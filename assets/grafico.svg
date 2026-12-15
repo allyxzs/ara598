@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Observações por espécie da demo do ARA 598">
+<rect width="820" height="460" fill="#f4f1e2"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#2e4a34">ARA 598 — Ciência Cidadã</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#5c7263">Registros por espécie no caderno fictício da demo · 10 observações, 37 indivíduos</text>
+<text x="40" y="122" font-family="Georgia,serif" font-size="15" fill="#2e4a34">bem-te-vi</text>
+<rect x="320" y="108" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="108" width="380" height="16" rx="3" fill="#4e7a3a"/>
+<text x="712" y="122" font-family="Georgia,serif" font-size="13" fill="#2e4a34">3</text>
+<text x="40" y="156" font-family="Georgia,serif" font-size="15" fill="#2e4a34">borboleta-azul (fictícia)</text>
+<rect x="320" y="142" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="142" width="253" height="16" rx="3" fill="#4e7a3a"/>
+<text x="712" y="156" font-family="Georgia,serif" font-size="13" fill="#2e4a34">2</text>
+<text x="40" y="190" font-family="Georgia,serif" font-size="15" fill="#2e4a34">quero-quero</text>
+<rect x="320" y="176" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="176" width="253" height="16" rx="3" fill="#4e7a3a"/>
+<text x="712" y="190" font-family="Georgia,serif" font-size="13" fill="#2e4a34">2</text>
+<text x="40" y="224" font-family="Georgia,serif" font-size="15" fill="#2e4a34">sabiá-laranjeira</text>
+<rect x="320" y="210" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="210" width="253" height="16" rx="3" fill="#4e7a3a"/>
+<text x="712" y="224" font-family="Georgia,serif" font-size="13" fill="#2e4a34">2</text>
+<text x="40" y="258" font-family="Georgia,serif" font-size="15" fill="#2e4a34">borboleta-amarela (fictícia)</text>
+<rect x="320" y="244" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="244" width="127" height="16" rx="3" fill="#4e7a3a"/>
+<text x="712" y="258" font-family="Georgia,serif" font-size="13" fill="#2e4a34">1</text>
+<text x="40" y="294" font-family="Georgia,serif" font-size="17" fill="#2e4a34">Progresso dos projetos coletivos</text>
+<text x="40" y="326" font-family="Georgia,serif" font-size="15" fill="#2e4a34">Aves da praça</text>
+<rect x="320" y="312" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="312" width="133" height="16" rx="3" fill="#b07d2b"/>
+<text x="712" y="326" font-family="Georgia,serif" font-size="13" fill="#2e4a34">35%</text>
+<text x="40" y="360" font-family="Georgia,serif" font-size="15" fill="#2e4a34">Borboletas do jardim</text>
+<rect x="320" y="346" width="380" height="16" rx="3" fill="#dde3c8"/>
+<rect x="320" y="346" width="114" height="16" rx="3" fill="#b07d2b"/>
+<text x="712" y="360" font-family="Georgia,serif" font-size="13" fill="#2e4a34">30%</text>
+<text x="40" y="442" font-family="Georgia,serif" font-size="12" fill="#7a8a6d">Dados fictícios. Gráfico gerado pelo próprio ARA 598 (comando grafico).</text>
+</svg>
