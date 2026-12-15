@@ -1,0 +1,11 @@
+{
+  "nome": "Caderno de campo do bairro (exemplo fictício)",
+  "projetos": [
+    {"nome": "Aves da praça", "metaObservacoes": 20},
+    {"nome": "Borboletas do jardim", "metaObservacoes": 10}
+  ],
+  "observacoes": [
+    {"id": "OBS-01", "especie": "bem-te-vi", "local": "Praça central fictícia", "data": "2026-12-01", "quantidade": 3, "observador": "Ana (fictícia)", "projeto": "Aves da praça", "metodo": "contagem visual"},
+    {"id": "OBS-05", "especie": "borboleta-azul (fictícia)", "local": "Jardim comunitário fictício", "data": "2026-12-06", "quantidade": 7, "observador": "Clara (fictícia)", "projeto": "Borboletas do jardim", "metodo": "transecto"}
+  ]
+}
